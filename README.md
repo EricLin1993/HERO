@@ -4,8 +4,8 @@
 
 **HERO** (a **H**ankel-based **E**fficient **R**econstructions with **O**ptimization) is a fast and memory-saving structured low-rank algorithm for reconstructing hypercomplex NMR spectra. 
 
+<img width="972" height="526" alt="image" src="https://github.com/user-attachments/assets/25a87d1c-bea1-4644-8628-b7c741efc175" />
 
-<img width="900" height="526" alt="image" src="https://github.com/user-attachments/assets/54f6fea4-681a-446c-8a07-6562225b1f40" />
 
 # Content
 
